@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: Community and People Lead
+role: Interim Executive Director
 
 # Organizations/Affiliations
 organizations:
