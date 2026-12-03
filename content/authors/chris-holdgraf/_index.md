@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: Executive Director & Co-Founder
+role: Co-Founder & Executive Director Emeritus
 
 # Organizations/Affiliations
 organizations:
@@ -53,11 +53,11 @@ email: "choldgraf@berkeley.edu"
 user_groups:
 - Founders
 - Founding Steering Council
-- Core Team
+- Alumni
 ---
 
 
-Chris is the Executive Director of [2i2c](https://2i2c.org). He is on the [Jupyter Executive Council](https://ec.jupyter.org) as well as the [Jupyter Foundation Board](https://jupyterfoundation.org). He has been a co-lead of several projects within the Jupyter ecosystem for over ten years (particularly the [JupyterHub and Binder projects](https://jupyterhub-team-compass.readthedocs.io/en/latest/team.html#jupyterhub-team), as well as the [Jupyter Book project](https://jupyterbook.org)). He’s interested in the boundary between technology, open-source software, and research and education workflows, as well as how open communities can support and extend these workflows to make science more impactful and inclusive.
+Chris is a co-founder and Executive Director Emeritus of [2i2c](https://2i2c.org). He is on the [Jupyter Executive Council](https://ec.jupyter.org) as well as the [Jupyter Foundation Board](https://jupyterfoundation.org). He has been a co-lead of several projects within the Jupyter ecosystem for over ten years (particularly the [JupyterHub and Binder projects](https://jupyterhub-team-compass.readthedocs.io/en/latest/team.html#jupyterhub-team), as well as the [Jupyter Book project](https://jupyterbook.org)). He’s interested in the boundary between technology, open-source software, and research and education workflows, as well as how open communities can support and extend these workflows to make science more impactful and inclusive.
 
 He was previously a post-doctoral researcher in the Department of Statistics at [UC Berkeley](https://www.berkeley.edu/), and a Community Architect with the [Division of Data Science](https://data.berkeley.edu/) at Berkeley. His background is in cognitive and computational neuroscience, where he used [predictive models to understand the auditory system](https://www.nature.com/articles/ncomms13654) in the human brain.
 
