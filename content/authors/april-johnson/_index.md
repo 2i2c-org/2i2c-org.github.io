@@ -33,6 +33,12 @@ social:
 - icon: envelope
   icon_pack: fas
   link: 'mailto:april@2i2c.org'
+- icon: linkedin
+  icon_pack: fab
+  link: https://www.linkedin.com/in/apriljohnson/
+- icon: github
+  icon_pack: fab
+  link: https://github.com/aprilmj
 
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
@@ -44,10 +50,11 @@ user_groups:
 - Core Team
 ---
 
-April is a people & transformation consultant who brings ideas to life, whether that's making big change happen or creating teams from scratch. She has helped people make their businesses greener, design and build their technology and talent organizations, go public, incorporate new capabilities through acquisition, and scale up for the future. 
+April is a people & transformation leader who brings ideas to life, whether that's making big change happen or creating teams from scratch. She's passionate about community building, in and outside of technology. At 2i2c, she applies the most useful ideas from agile software delivery and design to open source and open science communities. 
 
 **Highlights**:
 
 - 20+ years growing and guiding technology organizations
+- commmunity building and connection
 - Ex-Global Head of Transformation at Thoughtworks (Europe, Latin America, India, North America, and Asia)
 - expertise in human-centered design, agility, people leadership, change, leading remote and asynchronous agile teams, coaching, and non-profit development.
