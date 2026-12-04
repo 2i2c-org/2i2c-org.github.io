@@ -19,6 +19,8 @@ We are excited to announce that [Chris Holdgraf](https://2i2c.org/author/chris-h
 This marks an important milestone in the evolution of 2i2c!
 This post is a short description about why we're taking this step as an organization.
 
+{{< figure src="featured.png" alt="Headshots of Chris Holdgraf, outgoing Executive Director, and April Johnson, interim Executive Director" >}}
+
 ## Chris is joining Astera's Open Science team to lead *The Stacks*
 
 Over the past several months, 2i2c has been working alongside the [Astera Institute](http://astera.org) to provide guidance and consulting on their experimental publishing platform called [The Stacks](http://thestacks.org).
