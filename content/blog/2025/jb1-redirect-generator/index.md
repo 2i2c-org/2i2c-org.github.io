@@ -41,3 +41,6 @@ https://github.com/jupyter/governance/blob/bcdae30efdecbe75bc4751ef1fe1e602fe82e
 - [jb1-redirect-generator repository](https://github.com/jupyter-book/jb1-redirect-generator)
 - [Jupyter governance PR using the new script](https://github.com/jupyter/governance/pull/307)
 
+## Acknowledgements
+
+- Thanks to [NASA Open Science / ScienceCore](../../../collaborators/nasa-open-science/) for supporting this work.

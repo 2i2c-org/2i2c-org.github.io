@@ -32,3 +32,4 @@ The talk shares why the Jupyter Book 2 and MyST stack was rebuilt, and how it su
 
 - Thanks to [Project Pythia](../../../collaborators/pythia/) and to [BIDS](../../../collaborators/bids/) for supporting deeper [foundational contributions](../../2025/foundational-contributions/) like this in Jupyter Book.
 - Thanks to the [Jupyter Book](../../../collaborators/jupyter-book/) team for helping out with slide creation and doing all the work Angus spoke about here!
+- Thanks to [NASA Open Science / ScienceCore](../../../collaborators/nasa-open-science/) for supporting this work.
