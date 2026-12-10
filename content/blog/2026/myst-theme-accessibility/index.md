@@ -37,3 +37,4 @@ The team also published accessibility statements you can point your own institut
 ## Acknowledgements
 
 - Thanks to Silas ([@pancakereport](https://github.com/pancakereport)) at [BIDS](../../../collaborators/bids/) for surfacing these issues and iterating on them!
+- Thanks to [NASA Open Science / ScienceCore](../../../collaborators/nasa-open-science/) for supporting this work.
